@@ -589,8 +589,6 @@ This is a case study project. Feel free to fork and modify for your learning pur
 
 ---
 
-**Built with ❤️ for learning Distributed Systems**
-
 
 
 
