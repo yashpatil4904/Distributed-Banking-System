@@ -1,0 +1,39 @@
+{
+  "name": "distributed-banking-system",
+  "version": "1.0.0",
+  "description": "A distributed banking system with concurrent multi-account transactions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon backend/server.js",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd frontend && npm install",
+    "setup": "node scripts/setup.js",
+    "test:rpc": "node scripts/test-rpc.js",
+    "test:load": "node scripts/generate-load.js",
+    "cli": "node cli.js"
+  },
+  "keywords": [
+    "distributed-systems",
+    "banking",
+    "rpc",
+    "concurrency",
+    "replication"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.0",
+    "ws": "^8.13.0",
+    "axios": "^1.4.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.0"
+  }
+}

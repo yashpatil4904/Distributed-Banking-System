@@ -1,0 +1,388 @@
+.system-status {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.status-header {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.status-header h2 {
+  font-size: 24px;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.status-header p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 24px;
+}
+
+.status-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.status-card .card-icon {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.status-card h3 {
+  font-size: 18px;
+  color: #111827;
+  margin-bottom: 20px;
+}
+
+.nodes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.node-item {
+  padding: 16px;
+  background: #f9fafb;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+}
+
+.node-item.active {
+  border-color: #10b981;
+  background: #ecfdf5;
+}
+
+.node-item.inactive {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.node-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.node-name {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111827;
+}
+
+.node-status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.node-status-badge.active {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.node-status-badge.inactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.node-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+.node-detail {
+  display: flex;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.detail-label {
+  color: #6b7280;
+}
+
+.detail-value {
+  color: #111827;
+  font-weight: 600;
+}
+
+.leader-badge {
+  padding: 4px 12px;
+  background: #fef3c7;
+  color: #92400e;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.locks-info,
+.thread-info,
+.election-info,
+.replication-info,
+.loadbalancer-info,
+.mapreduce-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lock-stat,
+.thread-stat,
+.election-item,
+.replication-stat,
+.lb-stat,
+.mr-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.lock-label,
+.thread-label,
+.election-label,
+.replication-label,
+.lb-label,
+.mr-label {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.lock-value,
+.thread-value,
+.election-value,
+.replication-value,
+.lb-value,
+.mr-value {
+  font-size: 14px;
+  color: #111827;
+  font-weight: 700;
+}
+
+.sync-status {
+  color: #10b981 !important;
+}
+
+.election-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.election-btn {
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.election-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.election-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.election-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.bully-btn {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
+}
+
+.bully-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+}
+
+.ring-btn {
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+  color: white;
+}
+
+.ring-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+}
+
+.thread-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 24px;
+  background: #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.3s;
+}
+
+.progress-label {
+  font-size: 12px;
+  color: #6b7280;
+  text-align: center;
+}
+
+.distribution-chart {
+  margin-top: 8px;
+}
+
+.chart-label {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.distribution-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.bar-label {
+  font-size: 12px;
+  color: #6b7280;
+  min-width: 60px;
+}
+
+.bar {
+  flex: 1;
+  height: 20px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.3s;
+}
+
+.bar-value {
+  font-size: 12px;
+  color: #111827;
+  font-weight: 600;
+  min-width: 40px;
+  text-align: right;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.metric-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+  border-radius: 12px;
+  transition: all 0.3s;
+}
+
+.metric-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.metric-icon {
+  font-size: 32px;
+}
+
+.metric-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metric-label {
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.metric-value {
+  font-size: 24px;
+  color: #111827;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .status-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .node-details {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .distribution-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .bar-label,
+  .bar-value {
+    text-align: left;
+  }
+}
+
+
+
+
